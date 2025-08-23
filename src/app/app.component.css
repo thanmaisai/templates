@@ -1,0 +1,9 @@
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+i-lucide {
+  display: inline-flex;
+}
