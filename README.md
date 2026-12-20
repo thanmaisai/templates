@@ -1,6 +1,6 @@
 # 🚀 Template Repository
 
-This repository holds **seed projects / starter templates** for quickly bootstrapping modern web apps.  
+This repository holds **seed projects / starter templates** for quickly bootstrapping modern web and iOS apps.  
 It serves as a **quick start kit** containing ready-to-use setups for projects.
 
 ## 📂 Repository Structure
@@ -8,7 +8,8 @@ It serves as a **quick start kit** containing ready-to-use setups for projects.
 ```
 Template/
 ├── React-tailwind-18-template/   # React 18 + Tailwind CSS boilerplate
-└── Angular-tailwind-17-template/ # Angular 17 + Tailwind CSS boilerplate
+├── Angular-tailwind-17-template/ # Angular 17 + Tailwind CSS boilerplate
+└── iOS-SwiftUI-template/         # Plain SwiftUI iOS app (XcodeGen, tests, rename script)
 ```
 
 ## ⚡ Getting Started
@@ -35,6 +36,15 @@ npm install
 ng serve
 ```
 - Starts the Angular app at http://localhost:4200/
+
+### 4. Run the iOS template
+```bash
+cd iOS-SwiftUI-template
+brew install xcodegen
+./setup.sh MyApp com.yourname
+open MyApp.xcodeproj
+```
+- See [iOS-SwiftUI-template/README.md](iOS-SwiftUI-template/README.md)
 
 ## 📌 Notes
 - Each template is fully independent – install dependencies inside its own folder.
